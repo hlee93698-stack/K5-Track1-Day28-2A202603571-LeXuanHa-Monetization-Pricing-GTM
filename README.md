@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Lê Xuân Hạ
+- Mã học viên: 2A202603571
+- Lớp: K5 - Track 1
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc vận hành (COO) hoặc Trưởng phòng dự án chi từ ngân sách vận hành, trả theo Usage 21.000đ cho mỗi biên bản họp hoàn thành được mở hoặc chia sẻ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi: chi phí mỗi biên bản hoàn thành là 6.356đ (đủ 4 lớp, biến thể A), giá bán 21.000đ cho biên lãi gộp 69,7% (lãi gộp 4,18 triệu/tháng với khách 40 ghế, 336 cuộc họp); tỷ lệ biên bản được mở/chia sẻ hiện là 85,0%, cao hơn ngưỡng sống còn 64,3% là 20,7 điểm phần trăm.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp qua kênh PLG nhúng trực tiếp vào Google Calendar/Meet/Zoom và Slack ngay sau cuộc họp lúc 17h30 (tránh chi trước 47 triệu Sales-led khi runway còn 9 tháng), thuyết phục duyệt mua bằng timestamp để kiểm chứng và bộ bằng chứng ghi rõ 2 tài sản đã có, 4 tài sản còn thiếu kèm deadline.
 
 | Phần | Ở đâu |
 |---|---|
